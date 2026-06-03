@@ -1,7 +1,7 @@
-626f81a219514c1f14d46abfe5333118 *DESCRIPTION
+07c75eccf196930164e11a2b2620e521 *DESCRIPTION
 f215a796060787a04547749e0ad4262d *LICENSE
 07147369ebd88ec00008bdee21c17488 *NAMESPACE
-bdb1594709b2afb5067471fd8e25d322 *NEWS.md
+2075bb30352bee682e02b773f0f93a00 *NEWS.md
 0eeba376fb3dc9025c151642b5a5e4cc *R/RcppExports.R
 4c24c33229ae3c5d994d2ab7caf73acd *R/achievements.R
 2b363709f92cb91335b087597ddca2a9 *R/animation.R
@@ -32,7 +32,7 @@ eeb25bb8add87624a21982546d920fcb *R/reviewer.R
 9b9f6849f526168479def2978ef77d0c *R/run.R
 d9c93dad223e9156b0131d00e94aac2f *R/save_io.R
 1639526ce220c030ff7cdb1f1f4117c9 *R/save_migrate.R
-6e7b2118437801cde97f492d0b6902b6 *R/shoot.R
+208e811aaf1891d3a08d69a50499a93c *R/shoot.R
 4482971639236c8b0b4ef22f4ac96081 *R/shoot_derived.R
 e9913bf3e2092e9160f859511749e2cb *R/shoot_engine.R
 0129c90ac9003d80bd96ca8790befd5b *R/shoot_search.R
@@ -43,7 +43,7 @@ d24797589ab5467196d05fa9706cd3ec *R/unlocks.R
 cfad9f81adaacdb7d683df37f35dcd2c *R/vocab.R
 f9acfa055c65aee5e0a86e93139191a6 *R/wardrobe.R
 9a8f9f732d725a660b0244ab3be90e0f *R/zzz.R
-d842718c257f0a2fa1c0da96529c1f93 *README.md
+1e106277ade514d957b446d63c1d2bb2 *README.md
 30d1aae812469618e45916eb306a94b4 *build/vignette.rds
 ef414ccd258e26faa7b8eeeada50f8f1 *inst/CITATION
 4e1bf77e9c784ef2c58d9f0154b42f0a *inst/achievements/v1.yaml
@@ -102,14 +102,14 @@ b85a7077e373ad6ba0bf6c246751e85f *man/mascot_render.Rd
 1652eeeeb326b66a3c9fda485e7fcd65 *man/mascot_state.Rd
 af05d1192620d783fd2e7a01ce80f304 *man/presentation.Rd
 e4ece996f6b19dcc535dddc429edb48b *man/progress.Rd
-6172e7527bf8398f704663c94f911590 *man/reset.Rd
+62e4439d63728b9fb7ba16b8abbcbb97 *man/reset.Rd
 744deb390cf341f2411fc207332f22bf *man/reviewer_response.Rd
 4fbf7e013a47d698982fd3cde1b673af *man/run_log.Rd
 b51a470d9a403381f176edf17da326d1 *man/shoot.Rd
 4756bba382b9262ef09b95cb1d157c22 *man/texanshootR-options.Rd
-faeb88446414b090688fae4b7b56c7e4 *man/texanshootR-package.Rd
+7086236f8fd7ffac296b71542c0a86d2 *man/texanshootR-package.Rd
 c701552fe4964cbea36049cb05fc5a49 *man/validate_messages.Rd
-423b27fc15ee6fcc8694866b85bf5401 *man/vocab.Rd
+503d92d0517d9ca629b1522caa0c2240 *man/vocab.Rd
 6636212c632132dbea40a582d2cf14fa *man/wardrobe.Rd
 c97442fba97717cbba4c21be09b42112 *src/RcppExports.cpp
 9b63f3555c210dd6dcf35c250020d39c *src/families.cpp
